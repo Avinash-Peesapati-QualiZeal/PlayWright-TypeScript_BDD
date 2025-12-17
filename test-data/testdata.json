@@ -1,0 +1,171 @@
+{
+  "accounts": [
+    {
+      "testCaseName": "SF_ACC_01",
+      "accountName": "Global Tech Ltd",
+      "accountType": "Customer - Direct",
+      "industry": "Technology",
+      "website": "https://globaltech.com",
+      "phone": "+1-555-0123",
+      "billingAddress": {
+        "street": "123 Tech Street",
+        "city": "San Francisco",
+        "state": "Ohio",
+        "zipCode": "94105",
+        "country": "United States"
+      },
+      "annualRevenue": 5000000,
+      "numberOfEmployees": 150,
+      "accountOwner": "Vignesh Ponna"
+    },
+    {
+      "testCaseName": "SF_ACC_02",
+      "accountName": "Future Works Inc",
+      "accountType": "Prospect",
+      "industry": "Consulting",
+      "website": "https://futureworks.com",
+      "phone": "+1-555-0456",
+      "billingAddress": {
+        "street": "456 Innovation Ave",
+        "city": "New York",
+        "state": "NY",
+        "zipCode": "10001",
+        "country": "USA"
+      },
+      "annualRevenue": 2000000,
+      "numberOfEmployees": 75,
+      "accountOwner": "Vignesh Ponna"
+    }
+  ],
+  "contacts": [
+    {
+      "testCaseName": "SF_CONTACT_01",
+      "salutation": "Mr.",
+      "firstName": "John",
+      "lastName": "Doe",
+      "email": "john.doe@test.com",
+      "phone": "9876543210",
+      "mobile": "+1-555-0199",
+      "accountName": "Global Tech Ltd",
+      "title": "CTO",
+      "department": "Technology",
+      "leadSource": "Web",
+      "mailingAddress": {
+        "street": "123 Tech Street",
+        "city": "San Francisco",
+        "state": "CA",
+        "zipCode": "94105",
+        "country": "USA"
+      }
+    },
+    {
+      "testCaseName": "SF_CONTACT_02",
+      "salutation": "Ms.",
+      "firstName": "Priya",
+      "lastName": "Sharma",
+      "email": "priya.sharma@test.com",
+      "phone": "8765432109",
+      "mobile": "+1-555-0200",
+      "accountName": "Future Works Inc",
+      "title": "Senior Consultant",
+      "department": "Consulting",
+      "leadSource": "Trade Show",
+      "mailingAddress": {
+        "street": "456 Innovation Ave",
+        "city": "New York",
+        "state": "NY",
+        "zipCode": "10001",
+        "country": "USA"
+      }
+    },
+    {
+      "testCaseName": "SF_CONTACT_CREATE_01",
+      "salutation": "Mr.",
+      "firstName": "QA",
+      "lastName": "Automation",
+      "email": "qa.contact+bdd001@example.com",
+      "phone": "9876543210",
+      "accountName": "Global Tech Ltd"
+    }
+  ],
+  "opportunities": [
+    {
+      "testCaseName": "SF_OPP_01",
+      "opportunityName": "Global Tech Deal",
+      "accountName": "Global Tech Ltd",
+      "type": "New Customer",
+      "leadSource": "Web",
+      "amount": 50000,
+      "closeDate": "2025-09-30",
+      "stage": "Prospecting",
+      "probability": 10,
+      "nextStep": "Initial Demo",
+      "description": "Enterprise software implementation project",
+      "forecastCategory": "Pipeline"
+    },
+    {
+      "testCaseName": "SF_OPP_02",
+      "opportunityName": "Future Works Deal",
+      "accountName": "Future Works Inc",
+      "type": "New Customer",
+      "leadSource": "Trade Show",
+      "amount": 75000,
+      "closeDate": "2025-10-15",
+      "stage": "Qualification",
+      "probability": 25,
+      "nextStep": "Requirements Gathering",
+      "description": "Digital transformation consulting engagement",
+      "forecastCategory": "Best Case"
+    }
+  ],
+  "leads": [
+    {
+      "testCaseName": "SF_LEAD_01",
+      "salutation": "Ms.",
+      "firstName": "Sarah",
+      "lastName": "Connor",
+      "company": "Tech Innovations LLC",
+      "email": "sarah.connor@techinnovations.com",
+      "phone": "+1-555-0300",
+      "leadSource": "Web",
+      "industry": "Technology",
+      "currentStatus": "Working",
+      "rating": "Hot",
+      "annualRevenue": 1000000,
+      "numberOfEmployees": 50,
+      "address": {
+        "street": "789 Future St",
+        "city": "Austin",
+        "state": "TX",
+        "zipCode": "73301",
+        "country": "United States"
+      },
+      "expectedStatus": "Qualified",
+      "expectedOutcome": "Lead should move to \"Qualified\""
+    },
+    {
+      "testCaseName": "SF_LEAD_02",
+      "salutation": "Mr.",
+      "firstName": "Rajesh",
+      "lastName": "Kumar",
+      "company": "Digital Solutions Corp",
+      "email": "rajesh.kumar@digitalsolutions.com",
+      "phone": "+1-555-0400",
+      "leadSource": "Partner Referral",
+      "industry": "Manufacturing",
+      "currentStatus": "New",
+      "rating": "Warm",
+      "annualRevenue": 2500000,
+      "numberOfEmployees": 200,
+      "address": {
+        "street": "321 Progress Ave",
+        "city": "Chicago",
+        "state": "IL",
+        "zipCode": "60601",
+        "country": "USA"
+      },
+      "expectedStatus": "Contacted",
+      "expectedOutcome": "Lead should update to \"Contacted\""
+    }
+  ]
+}
